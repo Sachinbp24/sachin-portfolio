@@ -114,6 +114,8 @@ main, footer { position: relative; z-index: 1; }
 .timeline-item { position: relative; display: grid; grid-template-columns: 170px 1fr; padding: 48px 0 20px 28px; border-left: 1px solid var(--line); }
 .timeline-marker { position: absolute; width: 9px; height: 9px; left: -5px; top: 53px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 18px var(--cyan); }
 .timeline-date { color: var(--cyan); font-size: 12px; }
+.company-heading { display: flex; align-items: center; gap: 12px; }
+.company-logo { width: 42px; height: 42px; flex: 0 0 42px; object-fit: contain; padding: 3px; border-radius: 10px; background: rgba(255,255,255,.94); }
 .company { color: var(--muted); font-size: 11px; letter-spacing: .12em; }
 .timeline-content h3 { margin: 8px 0 14px; font-family: var(--font-display); font-size: 30px; }
 .timeline-content > p { max-width: 720px; color: var(--muted); line-height: 1.7; }
